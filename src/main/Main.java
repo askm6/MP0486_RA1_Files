@@ -37,8 +37,10 @@ public class Main {
 			float precio = sc.nextFloat();
 			System.out.print("Introduzca Descripción del producto: ");
 			String desc = sc.next();
+			System.out.print("¿Está disponible? (true/false): ");
+	        boolean disponible = sc.nextBoolean();
 			//Añado elementos al array
-			productos.add(new Producto(precio,nombreProducto,desc));
+			productos.add(new Producto(precio,nombreProducto,desc,disponible));
 			//Escribo en el fichero la información de cada producto
 			pw.append(productos.get(i).toString());
 		}
